@@ -1,4 +1,4 @@
-# Hi, I'm Okan 👋
+# Hi, I'm Nerezo 👋
 
 ## 🤖 AI & Agents
 - [agent-factory](https://github.com/nerezo/agent-factory) — AI Agent Factory visualizator
