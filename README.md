@@ -4,6 +4,7 @@
 - [agent-factory](https://github.com/nerezo/agent-factory) — AI Agent Factory visualizator
 - [ai-dev-lab](https://github.com/nerezo/ai-dev-lab) — Course lab repository
 - [portrivet](https://github.com/nerezo/portrivet) — LLM-assisted shipment-event protocol adapter
+- [memories-that-fade](https://github.com/nerezo/memories-that-fade) — Language model memory via compressed attention states instead of stored text (research prototype)
 
 ## 🧰 Backend & APIs
 - [recipe-manager-api](https://github.com/nerezo/recipe-manager-api)
